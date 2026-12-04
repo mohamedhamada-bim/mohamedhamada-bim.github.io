@@ -54,7 +54,7 @@ function render(lang){
  g(t.wLabel,t.wHead,rows(t.why))+g(t.eLabel,t.eHead,rows(t.exp))+
  g(t.kLabel,t.kHead,D.skillGroups.map(x=>'<h3>'+esc(lang==='ar'?x.ar:x.en)+'</h3><ul>'+x.items.map(i=>'<li>'+esc(i)+'</li>').join('')+'</ul>').join(''))+
  g(t.yLabel,t.yHead,'<p>'+esc(t.yText)+'</p>'+A('https://youtube.com/@mohamedhamada36',t.yLink)+D.playlists.map(p=>A(p[1],p[0])).join(''))+
- g(t.cLabel,t.cHead,'<dl><div><dt>'+esc(t.phone)+'</dt><dd dir="ltr">0592782984</dd></div><div><dt>'+esc(t.mail)+'</dt><dd dir="ltr">mohamedacount016@gmail.com</dd></div></dl><p class="t" style="margin-top:12px"><a href="https://www.linkedin.com/in/mohamed-hamada-0a9640277" rel="noopener">'+esc(t.li)+'</a></p>'+A('https://www.tiktok.com/@engineer.mohamed66',t.tt))+
+ g(t.cLabel,t.cHead,'<dl><div><dt>'+esc(t.mail)+'</dt><dd dir="ltr">mohamedacount016@gmail.com</dd></div></dl><p class="t" style="margin-top:12px"><a href="https://www.linkedin.com/in/mohamed-hamada-0a9640277" rel="noopener">'+esc(t.li)+'</a></p>'+A('https://www.tiktok.com/@engineer.mohamed66',t.tt))+
  '<p class="close">'+esc(t.close)+'</p>';
  document.querySelectorAll('.sw button').forEach(b=>b.onclick=()=>render(b.dataset.l));
 }
