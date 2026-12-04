@@ -42,7 +42,7 @@ function render(lang){
  '<div class="sw" role="group" aria-label="Language"><button type="button" aria-pressed="'+(lang==='ar')+'" data-l="ar">العربية</button><button type="button" aria-pressed="'+(lang==='en')+'" data-l="en">English</button></div>'+
  '<h1>'+esc(t.title)+'</h1><p class="fact">'+esc(t.fact)+'</p><p>'+esc(t.intro)+'</p>'+
  g(t.sLabel,t.sHead,rows(t.services,1))+
- g(t.aLabel,t.aHead,'<img src="mohamed.jpg" alt="'+(lang==='ar'?'محمد حمادة في مكتب الموقع':'Mohamed Hamada at his site office')+'"><p>'+esc(t.about)+'</p><dl>'+t.facts.map(f=>'<div><dt>'+esc(f[0])+'</dt><dd>'+esc(f[1])+'</dd></div>').join('')+'</dl>')+
+ g(t.aLabel,t.aHead,'<img src="2-mohamed.jpg" alt="'+(lang==='ar'?'محمد حمادة في مكتب الموقع':'Mohamed Hamada at his site office')+'"><p>'+esc(t.about)+'</p><dl>'+t.facts.map(f=>'<div><dt>'+esc(f[0])+'</dt><dd>'+esc(f[1])+'</dd></div>').join('')+'</dl>')+
  g(sh[0],sh[1],D.story[lang].map(p=>'<p>'+esc(p)+'</p>').join(''))+
  g(t.wLabel,t.wHead,rows(t.why))+g(t.eLabel,t.eHead,rows(t.exp))+
  g(t.kLabel,t.kHead,'<ul>'+D.skills.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>')+
